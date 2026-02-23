@@ -6,6 +6,10 @@ spring:
     hibernate:
       ddl-auto: validate
 
+pizza:
+  kitchen:
+    cooks: 3
+
 management:
   endpoints:
     web:
